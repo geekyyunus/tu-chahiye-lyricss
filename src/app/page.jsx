@@ -157,7 +157,7 @@ export default function App() {
         className="fixed bottom-4 right-4 max-sm:text-[13px] text-sm text-white/40
     hover:text-white/60 transition-colors z-50 font-light tracking-wide"
       >
-        geekyyunus
+        swaliyayunus
       </motion.a>
     </div>
   );
